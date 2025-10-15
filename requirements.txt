@@ -1,0 +1,10 @@
+pytest
+playwright
+pytest-playwright
+python-dotenv
+pytest-html
+allure-pytest
+pytest-asyncio
+requests
+PyYAML
+black

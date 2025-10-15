@@ -1,0 +1,10 @@
+base_url: "http://localhost:5000"
+api_prefix: "/api/v1"
+retry:
+attempts: 2
+backoff_seconds: 1
+
+
+test_account:
+username_prefix: "autotest"
+password: "123456"
